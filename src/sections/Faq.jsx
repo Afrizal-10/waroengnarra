@@ -8,11 +8,11 @@ const data = [
   ],
   [
     "Berapa minimal pemesanan katering?",
-    "Minimal pemesanan katering adalah 25 porsi.",
+    "Minimal pemesanan katering adalah 50 porsi.",
   ],
   [
     "Area mana saja yang dilayani?",
-    "Kami melayani area Anjatan, Patrol, Sukra, Haurgeulis, Gantar, Compreng, Pagaden, Cipunagara, dan Binong. Pengantaran dikenakan ongkir.",
+    "Kami melayani area Anjatan, Patrol, Sukra, Haurgeulis, Gantar, Compreng, Pagaden, Cipunagara, dan Binong.",
   ],
   [
     "Bagaimana cara memesan makanan?",

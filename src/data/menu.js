@@ -140,14 +140,17 @@ export const menu = [
   },
   {
     id: 15,
-    nama: "Burger Ayam/Sapi + Chiken Pop",
+    nama: "Burger Mix Chiken Pop Hot Lava",
     harga: 20000,
     kategori: "Menu Paket",
-    foto: [`${BASE_URL}assets/images/menu/burger_pop.jpeg`],
+    foto: [
+      `${BASE_URL}assets/images/menu/burger_pop1.jpeg`,
+      `${BASE_URL}assets/images/menu/burger_pop2.jpeg`,
+    ],
   },
   {
     id: 16,
-    nama: "Burger Ayam/Sapi + Kentang",
+    nama: "Burger Mix Kentang",
     harga: 20000,
     kategori: "Menu Paket",
     foto: [`${BASE_URL}assets/images/menu/burger_kentang.jpeg`],
@@ -340,7 +343,7 @@ export const menu = [
   },
   {
     id: 39,
-    nama: "Ayam penyet Sambal Ijo",
+    nama: "Ayam penyet Sambal Ijo (Tanpa Nasi)",
     harga: 15000,
     kategori: "Paket Nasi",
     foto: [
@@ -348,6 +351,49 @@ export const menu = [
       `${BASE_URL}assets/images/menu/ayam_penyet2.jpeg`,
       `${BASE_URL}assets/images/menu/ayam_penyet3.jpeg`,
     ],
+  },
+  {
+    id: 40,
+    nama: "Es Teh Manis",
+    harga: 5000,
+    kategori: "Cool Drinks",
+    foto: [`${BASE_URL}assets/images/menu/es_teh_manis.jpeg`],
+  },
+  {
+    id: 41,
+    nama: "Nasi, Ayam Penyet Sambal Ijo",
+    harga: 20000,
+    kategori: "Paket Nasi",
+    foto: [`${BASE_URL}assets/images/menu/paket_nasi_penyet_sambal_ijo.jpeg`],
+  },
+  {
+    id: 42,
+    nama: "Burger Mix Nugget",
+    harga: 20000,
+    kategori: "Menu Paket",
+    foto: [`${BASE_URL}assets/images/menu/burger_nugget.jpeg`],
+  },
+  {
+    id: 43,
+    nama: "Susu Ketan Hitam",
+    harga: 12000,
+    kategori: "Cool Drinks",
+    foto: [`${BASE_URL}assets/images/menu/suketi.jpeg`],
+  },
+  {
+    id: 44,
+    nama: "Paket Katering Nasi + Chiken Geprek + Mineral",
+    harga: 21000,
+    kategori: "Paket Katering",
+    deskripsi: "Paket katering untuk acara keluarga, dan lain-lain.",
+    foto: [`${BASE_URL}assets/images/menu/paket_katering_geprek.jpeg`],
+  },
+  {
+    id: 45,
+    nama: "Boba Brown",
+    harga: 15000,
+    kategori: "Cool Drinks",
+    foto: [`${BASE_URL}assets/images/menu/boba_brown.jpeg`],
   },
 ];
 

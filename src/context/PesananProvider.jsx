@@ -4,7 +4,7 @@ import {PesananContext} from "./pesananContext";
 import {menu} from "../data/menu.js";
 
 const minimal = (id) =>
-  menu.find((m) => m.id === id)?.kategori === "Katering" ? 25 : 1;
+  menu.find((m) => m.id === id)?.kategori === "Katering" ? 50 : 1;
 
 export default function PesananProvider({children}) {
   const [data, setData] = useState(() => {
