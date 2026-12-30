@@ -6,7 +6,7 @@ import {FiCheck, FiChevronDown, FiShoppingCart} from "react-icons/fi";
 import Gambar from "../components/ui/Gambar";
 import DetailMenu from "../sections/DetailMenu";
 import {rupiah} from "../utils/format";
-import {menu, kategoriList} from "../data/Menu";
+import {menu, kategoriList} from "../data/menu.js";
 import {usePesanan} from "../context/pesananContext";
 import Reveal from "../components/ui/Reveal";
 import {terbang} from "../utils/terbang";

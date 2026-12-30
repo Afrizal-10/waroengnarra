@@ -23,7 +23,7 @@ import {
 } from "react-icons/lu";
 import {FaFire, FaSnowflake} from "react-icons/fa";
 import {usePesanan} from "../../context/pesananContext";
-import {kategoriList} from "../../data/Menu";
+import {kategoriList} from "../../data/menu.js";
 
 const links = [
   ["Beranda", "/", FiHome],

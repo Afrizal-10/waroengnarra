@@ -1,7 +1,7 @@
 import {useEffect, useState} from "react";
 import {FiCheckCircle} from "react-icons/fi";
 import {PesananContext} from "./pesananContext";
-import {menu} from "../data/Menu";
+import {menu} from "../data/menu.js";
 
 const minimal = (id) =>
   menu.find((m) => m.id === id)?.kategori === "Katering" ? 25 : 1;
