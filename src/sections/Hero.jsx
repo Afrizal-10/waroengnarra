@@ -2,11 +2,10 @@ import {useEffect, useState} from "react";
 import {Link} from "react-router-dom";
 import JudulKetik from "../components/ui/JudulKetik";
 
-// pakai daftar nama file fotomu sendiri
 const foto = [
-  ["/assets/images/banner/banner.jpeg"],
-  ["/assets/images/banner/foto1.jpeg"],
-  ["/assets/images/banner/foto2.jpeg"],
+  [`${import.meta.env.BASE_URL}assets/images/banner/banner.jpeg`],
+  [`${import.meta.env.BASE_URL}assets/images/banner/foto1.jpeg`],
+  [`${import.meta.env.BASE_URL}assets/images/banner/foto2.jpeg`],
 ];
 
 export default function Hero() {

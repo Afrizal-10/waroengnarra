@@ -26,7 +26,7 @@ export default function TentangKami() {
 
       <div className="mt-8 grid items-center gap-10 lg:grid-cols-2">
         <Gambar
-          src="/assets/images/banner/banner.jpeg"
+          src={`${import.meta.env.BASE_URL}assets/images/banner/banner.jpeg`}
           alt="Waroeng Narra di Mangunjaya, Anjatan"
           className="aspect-[4/3] w-full"
         />

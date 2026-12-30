@@ -5,7 +5,7 @@ import {FiDownload, FiMinus, FiPlus, FiX} from "react-icons/fi";
 import {usePesanan} from "../context/pesananContext";
 import {rupiah} from "../utils/format";
 
-const QRIS = "/assets/images/banner/qris.jpeg";
+const QRIS = `${import.meta.env.BASE_URL}assets/images/banner/qris.jpeg`;
 const input =
   "w-full border-b border-[#9A8F89] bg-transparent py-2 outline-none focus:border-[#6E1F2F]";
 

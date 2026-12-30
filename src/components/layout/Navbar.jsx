@@ -67,8 +67,8 @@ export default function Navbar() {
           className="flex items-center gap-2 font-judul text-2xl font-bold text-[#6E1F2F]"
         >
           <img
-            src="/assets/images/banner/logo1.jpeg"
-            alt=""
+            src={`${import.meta.env.BASE_URL}assets/images/banner/logo1.jpeg`}
+            alt="Logo Waroeng Narra"
             className="h-9 w-9 rounded object-contain"
           />
           Waroeng Narra
