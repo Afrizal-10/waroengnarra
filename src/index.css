@@ -1,0 +1,134 @@
+@import "tailwindcss";
+@import "@fontsource/figtree/400.css";
+@import "@fontsource/figtree/500.css";
+@import "@fontsource/figtree/600.css";
+@import "@fontsource/figtree/700.css";
+@import "@fontsource/figtree/800.css";
+
+@theme {
+  --font-sans: "Figtree", sans-serif;
+  --font-judul: "Figtree", sans-serif;
+}
+
+body {
+  background: #f8f5f0;
+  color: #1b1416;
+}
+
+/* latar pop-up */
+.animasi-muncul {
+  animation: muncul 0.3s ease both;
+}
+.animasi-pudar {
+  animation: pudar 0.3s ease both;
+}
+
+/* detail menu */
+.animasi-naik {
+  animation: naik 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.animasi-turun {
+  animation: turun 0.3s ease-in both;
+}
+
+/* nota pesanan: dari bawah di HP */
+.panel-masuk {
+  animation: naik 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.panel-keluar {
+  animation: turun 0.3s ease-in both;
+}
+
+/* nota pesanan: dari kanan di desktop */
+@media (min-width: 768px) {
+  .panel-masuk {
+    animation-name: dari-kanan;
+  }
+  .panel-keluar {
+    animation-name: ke-kanan;
+  }
+}
+
+@keyframes muncul {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes pudar {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes naik {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes turun {
+  to {
+    transform: translateY(100%);
+  }
+}
+@keyframes dari-kanan {
+  from {
+    transform: translateX(100%);
+  }
+}
+@keyframes ke-kanan {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+.animasi-notif {
+  animation: notif 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes notif {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+}
+
+.liquid-glass {
+  background: linear-gradient(
+    135deg,
+    rgb(255 255 255 / 0.75),
+    rgb(255 255 255 / 0.4)
+  );
+  backdrop-filter: blur(10px) saturate(180%);
+  border: 1px solid rgb(255 255 255 / 0.6);
+  box-shadow:
+    inset 0 1px 1px rgb(255 255 255 / 0.9),
+    0 4px 16px rgb(0 0 0 / 0.18);
+}
+
+.shimmer {
+  position: relative;
+  overflow: hidden;
+}
+.shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 30%,
+    rgb(255 255 255 / 0.4) 50%,
+    transparent 70%
+  );
+  transform: translateX(-100%);
+  animation: kilau 2.8s ease-in-out infinite;
+}
+@keyframes kilau {
+  60%,
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shimmer::after {
+    display: none;
+  }
+}
