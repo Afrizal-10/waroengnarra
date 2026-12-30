@@ -22,7 +22,7 @@ export default function TentangKami() {
 
   return (
     <main className="mx-auto min-h-screen max-w-7xl px-4 py-10 md:px-8">
-      <h1 className="font-judul text-4xl font-bold">Tentang Kami</h1>
+      <h1 className="font-judul text-4xl font-bold">Tentang Waroeng Narra</h1>
 
       <div className="mt-8 grid items-center gap-10 lg:grid-cols-2">
         <Gambar

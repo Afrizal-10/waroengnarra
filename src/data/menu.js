@@ -74,14 +74,14 @@ export const menu = [
   {
     id: 8,
     nama: "Kwetiau Seafood",
-    harga: 15000,
+    harga: 17000,
     kategori: "Kwetiau",
     foto: [`${BASE_URL}assets/images/menu/kwetiau_seafood1.jpeg`],
   },
   {
     id: 9,
     nama: "Mie Hot Lava",
-    harga: 15000,
+    harga: 17000,
     kategori: "Ngemie",
     foto: [`${BASE_URL}assets/images/menu/mie_hot_lava1.jpeg`],
   },
@@ -99,7 +99,7 @@ export const menu = [
   {
     id: 11,
     nama: "Nasi, Ayam Bakar + Tempe Tahu + Lalapan",
-    harga: 20000,
+    harga: 25000,
     kategori: "Paket Nasi",
     foto: [
       `${BASE_URL}assets/images/menu/paket_ayam1.jpeg`,
@@ -282,6 +282,72 @@ export const menu = [
       {nama: "L", harga: 15000},
     ],
     foto: [`${BASE_URL}assets/images/menu/choco_crunchy.jpeg`],
+  },
+  {
+    id: 33,
+    nama: "Paket Katering Murah, Nasi + Ayam Bakar + Lalapan",
+    harga: 17000,
+    kategori: "Paket Katering",
+    deskripsi: "Paket katering murah untuk acara keluarga, dan lain-lain.",
+    foto: [`${BASE_URL}assets/images/menu/paket_katering_murah.jpeg`],
+  },
+  {
+    id: 34,
+    nama: "Paket Katering Hemat, Nasi + Ayam Bakar + Tahu Tempe + Lalapan + Minuman",
+    harga: 25000,
+    kategori: "Paket Katering",
+    deskripsi: "Paket katering hemat untuk acara keluarga, dan lain-lain.",
+    foto: [
+      `${BASE_URL}assets/images/menu/paket_katering_hemat1.jpeg`,
+      `${BASE_URL}assets/images/menu/paket_katering_hemat2.jpeg`,
+    ],
+  },
+  {
+    id: 35,
+    nama: "Paket Katering Nasi + Ayam Serundeng + Tahu Tempe + Lalapan + Jeruk ",
+    harga: 25000,
+    kategori: "Paket Katering",
+    deskripsi: "Paket katering untuk acara keluarga, dan lain-lain.",
+    foto: [`${BASE_URL}assets/images/menu/paket_katering_jeruk.jpeg`],
+  },
+  {
+    id: 36,
+    nama: "Paket Katering Nasi + Ayam Serundeng + Tahu Tempe + Lalapan + Minuman",
+    harga: 25000,
+    kategori: "Paket Katering",
+    deskripsi: "Paket katering untuk acara keluarga, dan lain-lain.",
+    foto: [`${BASE_URL}assets/images/menu/paket_katering_serundeng.jpeg`],
+  },
+  {
+    id: 37,
+    nama: "Paket Katering Ukuran Pecel, Nasi + Ayam Serundeng + Tahu Tempe + Lalapan + Minuman",
+    harga: 28000,
+    kategori: "Paket Katering",
+    deskripsi: "Paket katering untuk acara keluarga, dan lain-lain.",
+    foto: [`${BASE_URL}assets/images/menu/paket_katering_pecel.jpeg`],
+  },
+  {
+    id: 38,
+    nama: "Piscok Lumer",
+    harga: 15000,
+    kategori: "Menu Manis",
+    foto: [
+      `${BASE_URL}assets/images/menu/piscok1.jpeg`,
+      `${BASE_URL}assets/images/menu/piscok2.jpeg`,
+      `${BASE_URL}assets/images/menu/piscok3.jpeg`,
+      `${BASE_URL}assets/images/menu/piscok4.jpeg`,
+    ],
+  },
+  {
+    id: 39,
+    nama: "Ayam penyet Sambal Ijo",
+    harga: 15000,
+    kategori: "Paket Nasi",
+    foto: [
+      `${BASE_URL}assets/images/menu/ayam_penyet1.jpeg`,
+      `${BASE_URL}assets/images/menu/ayam_penyet2.jpeg`,
+      `${BASE_URL}assets/images/menu/ayam_penyet3.jpeg`,
+    ],
   },
 ];
 
