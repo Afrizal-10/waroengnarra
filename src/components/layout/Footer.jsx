@@ -18,26 +18,25 @@ const telepon = [
   ["+62 831-4877-4040", "6283148774040"],
 ];
 
-// Ganti user dan url dengan akun asli
 const medsos = [
   {
     nama: "Facebook",
     user: "Waroeng Narra",
-    url: "https://facebook.com/USERNAME",
+    url: "https://www.facebook.com/share/1ACbPfA9wG/",
     Icon: FaFacebookF,
     warna: "bg-[#1877F2]",
   },
   {
     nama: "Instagram",
-    user: "@username",
-    url: "https://instagram.com/USERNAME",
+    user: "Waroeng Narra",
+    url: "https://www.instagram.com/waroeng_narra?jplx=ejdwaGJ4eGVoazZp",
     Icon: FaInstagram,
     warna: "bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF]",
   },
   {
     nama: "TikTok",
-    user: "@username",
-    url: "https://tiktok.com/@USERNAME",
+    user: "Waroeng Narra",
+    url: "https://www.tiktok.com/@narraa95?_r=1&_t=ZS-9CiFeCJ3KZb",
     Icon: FaTiktok,
     warna: "bg-black ring-1 ring-white/30",
   },
