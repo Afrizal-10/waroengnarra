@@ -1,7 +1,11 @@
 import {useEffect} from "react";
 import {FiClock, FiMapPin, FiNavigation, FiPhone} from "react-icons/fi";
 
-const WA = `https://wa.me/6283824666534?text=${encodeURIComponent("Halo Waroeng Narra, saya mau tanya.")}`;
+const PESAN = encodeURIComponent("Halo Waroeng Narra, saya mau tanya.");
+const nomorWA = [
+  ["WhatsApp 1", "+62 838-2466-6534", "6283824666534"],
+  ["WhatsApp 2", "+62 831-4877-4040", "6283148774040"],
+];
 const MAPS =
   "https://www.google.com/maps/search/?api=1&query=Waroeng+Narra&query_place_id=ChIJuySFdyBJaS4RM1BWXjMNxgU";
 const PETA =
@@ -13,7 +17,8 @@ const info = [
     "Alamat",
     "Dusun Karang Jaya, Desa Mangunjaya, Kec. Anjatan, Kabupaten Indramayu, Jawa Barat 45256",
   ],
-  [FiPhone, "WhatsApp", "+62 838-2466-6534"],
+  [FiPhone, "WhatsApp 1", "+62 838-2466-6534"],
+  [FiPhone, "WhatsApp 2", "+62 831-4877-4040"],
   [FiClock, "Jam Operasional", "14.00 - 21.00 WIB"],
 ];
 
@@ -53,15 +58,26 @@ export default function Kontak() {
             ))}
           </ul>
 
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a
-              href={WA}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-sm bg-[#6E1F2F] px-6 py-3 font-semibold text-white"
-            >
-              <FiPhone aria-hidden="true" /> Chat WhatsApp
-            </a>
+          <div className="mt-8 flex flex-wrap items-start gap-3">
+            <details className="relative">
+              <summary className="inline-flex cursor-pointer list-none items-center gap-2 rounded-sm bg-[#6E1F2F] px-6 py-3 font-semibold text-white [&::-webkit-details-marker]:hidden">
+                <FiPhone aria-hidden="true" /> Chat WhatsApp ▾
+              </summary>
+              <div className="absolute left-0 top-full z-10 mt-2 w-64 overflow-hidden rounded-sm border border-[#6E1F2F] bg-white shadow-lg">
+                {nomorWA.map(([label, nomor, wa]) => (
+                  <a
+                    key={wa}
+                    href={`https://wa.me/${wa}?text=${PESAN}`}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="block px-4 py-3 text-[#1B1416] hover:bg-[#F8F5F0]"
+                  >
+                    <span className="block font-semibold">{label}</span>
+                    <span className="text-sm">{nomor}</span>
+                  </a>
+                ))}
+              </div>
+            </details>
             <a
               href={MAPS}
               target="_blank"

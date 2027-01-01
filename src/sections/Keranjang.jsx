@@ -6,6 +6,10 @@ import {usePesanan} from "../context/pesananContext";
 import {rupiah} from "../utils/format";
 
 const QRIS = `${import.meta.env.BASE_URL}assets/images/banner/qris.jpeg`;
+const nomorWA = [
+  ["WhatsApp 1", "6283824666534"],
+  ["WhatsApp 2", "6283148774040"],
+];
 const input =
   "w-full border-b border-[#9A8F89] bg-transparent py-2 outline-none focus:border-[#6E1F2F]";
 
@@ -85,8 +89,9 @@ export default function Keranjang() {
     ]
       .filter((baris) => typeof baris === "string")
       .join("\n");
+    const nomor = e.nativeEvent.submitter.value;
     window.open(
-      `https://wa.me/6283824666534?text=${encodeURIComponent(teks)}`,
+      `https://wa.me/${nomor}?text=${encodeURIComponent(teks)}`,
       "_blank",
       "noopener",
     );
@@ -221,7 +226,7 @@ export default function Keranjang() {
                     />
                     <a
                       href={QRIS}
-                      download="qris-waroeng-narra.webp"
+                      download="qris-waroeng-narra.jpeg"
                       className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-[#6E1F2F] underline"
                     >
                       <FiDownload aria-hidden="true" /> Simpan gambar QRIS
@@ -268,12 +273,19 @@ export default function Keranjang() {
             {form.cara === "Diantar" && (
               <p className="text-sm">Belum termasuk ongkir.</p>
             )}
-            <button
-              form="form-pesanan"
-              className="mt-3 flex w-full cursor-pointer items-center justify-center gap-2 bg-[#6E1F2F] py-3 font-semibold text-white"
-            >
-              <FaWhatsapp size={20} aria-hidden="true" /> Kirim via WhatsApp
-            </button>
+            <p className="mt-3 text-sm font-semibold">Kirim via WhatsApp ke:</p>
+            <div className="mt-2 grid grid-cols-2 gap-2">
+              {nomorWA.map(([label, wa]) => (
+                <button
+                  key={wa}
+                  form="form-pesanan"
+                  value={wa}
+                  className="flex cursor-pointer items-center justify-center gap-2 bg-[#6E1F2F] py-3 font-semibold text-white"
+                >
+                  <FaWhatsapp size={20} aria-hidden="true" /> {label}
+                </button>
+              ))}
+            </div>
           </footer>
         )}
       </aside>

@@ -16,7 +16,7 @@ const data = [
   ],
   [
     "Bagaimana cara memesan makanan?",
-    "Kirim pesan lewat WhatsApp ke +62 838-2466-6534, atau datang langsung ke warung di Dusun Karang Jaya, Desa Mangunjaya, Anjatan. Buka pukul 14.00 - 21.00 WIB.",
+    "Kirim pesan lewat WhatsApp ke +62 838-2466-6534 atau +62 831-4877-4040, atau datang langsung ke warung di Dusun Karang Jaya, Desa Mangunjaya, Anjatan. Buka pukul 14.00 - 21.00 WIB.",
   ],
 ];
 

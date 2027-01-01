@@ -1,14 +1,46 @@
 import {Link} from "react-router-dom";
 import {FiClock, FiMapPin, FiPhone} from "react-icons/fi";
+import {FaFacebookF, FaInstagram, FaTiktok} from "react-icons/fa6";
 
 const MAPS =
   "https://www.google.com/maps/search/?api=1&query=Waroeng+Narra&query_place_id=ChIJuySFdyBJaS4RM1BWXjMNxgU";
+
 const links = [
   ["Beranda", "/"],
   ["Menu", "/menu"],
   ["Promo", "/promo"],
   ["Tentang Kami", "/tentang-kami"],
   ["Kontak", "/kontak"],
+];
+
+const telepon = [
+  ["+62 838-2466-6534", "6283824666534"],
+  ["+62 831-4877-4040", "6283148774040"],
+];
+
+// Ganti user dan url dengan akun asli
+const medsos = [
+  {
+    nama: "Facebook",
+    user: "Waroeng Narra",
+    url: "https://facebook.com/USERNAME",
+    Icon: FaFacebookF,
+    warna: "bg-[#1877F2]",
+  },
+  {
+    nama: "Instagram",
+    user: "@username",
+    url: "https://instagram.com/USERNAME",
+    Icon: FaInstagram,
+    warna: "bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF]",
+  },
+  {
+    nama: "TikTok",
+    user: "@username",
+    url: "https://tiktok.com/@USERNAME",
+    Icon: FaTiktok,
+    warna: "bg-black ring-1 ring-white/30",
+  },
 ];
 
 export default function Footer() {
@@ -22,6 +54,27 @@ export default function Footer() {
           <p className="mt-3 text-sm">
             Jajanan, minuman, dan katering di Anjatan, Indramayu.
           </p>
+
+          <ul className="mt-5 space-y-3 text-sm">
+            {medsos.map(({nama, user, url, Icon, warna}) => (
+              <li key={nama}>
+                <a
+                  href={url}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`${nama}: ${user}`}
+                  className="flex items-center gap-3 hover:text-white"
+                >
+                  <span
+                    className={`grid h-9 w-9 shrink-0 place-items-center rounded-full text-white ${warna}`}
+                  >
+                    <Icon aria-hidden="true" />
+                  </span>
+                  {user}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <nav aria-label="Menu footer">
@@ -49,15 +102,18 @@ export default function Footer() {
             Dusun Karang Jaya, Desa Mangunjaya, Kec. Anjatan, Kabupaten
             Indramayu, Jawa Barat 45256
           </a>
-          <a
-            href="https://wa.me/6283824666534"
-            target="_blank"
-            rel="noreferrer"
-            className="flex gap-3 hover:text-white"
-          >
-            <FiPhone className="mt-1 shrink-0" aria-hidden="true" />
-            +62 838-2466-6534
-          </a>
+          {telepon.map(([nomor, wa]) => (
+            <a
+              key={wa}
+              href={`https://wa.me/${wa}`}
+              target="_blank"
+              rel="noreferrer"
+              className="flex gap-3 hover:text-white"
+            >
+              <FiPhone className="mt-1 shrink-0" aria-hidden="true" />
+              {nomor}
+            </a>
+          ))}
           <p className="flex gap-3">
             <FiClock className="mt-1 shrink-0" aria-hidden="true" />
             14.00 - 21.00 WIB
