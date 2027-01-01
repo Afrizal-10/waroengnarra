@@ -16,8 +16,8 @@ export const menu = [
   },
   {
     id: 2,
-    nama: "Burger",
-    harga: 15000,
+    nama: "Burger Ayam/Sapi",
+    harga: 12000,
     kategori: "Cemilan",
     foto: [
       `${BASE_URL}assets/images/menu/burger1.jpeg`,
@@ -124,7 +124,7 @@ export const menu = [
   {
     id: 13,
     nama: "Mie Setan Ceker",
-    harga: 15000,
+    harga: 17000,
     kategori: "Ngemie",
     foto: [
       `${BASE_URL}assets/images/menu/mie_ceker1.jpeg`,
@@ -134,7 +134,7 @@ export const menu = [
   {
     id: 14,
     nama: "Mie Setan Seafood",
-    harga: 15000,
+    harga: 17000,
     kategori: "Ngemie",
     foto: [`${BASE_URL}assets/images/menu/mie_seafood1.jpeg`],
   },
@@ -265,7 +265,7 @@ export const menu = [
   {
     id: 31,
     nama: "Coffe Brown Sugar",
-    harga: 8000,
+    harga: 12000,
     kategori: "Cool Drinks",
     ukuran: [
       {nama: "S", harga: 8000},
@@ -277,7 +277,7 @@ export const menu = [
   {
     id: 32,
     nama: "Choco Milk Crunchy",
-    harga: 10000,
+    harga: 12000,
     kategori: "Cool Drinks",
     ukuran: [
       {nama: "S", harga: 10000},
